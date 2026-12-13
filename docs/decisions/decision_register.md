@@ -38,7 +38,7 @@ Quy ước: giữ nguyên mã, không đánh số lại. Không ghi ngày phê d
 | D-27 | Vị trí so với roadmap | Accepted | v0.3 (13.1–13.7) | [roadmap.md](../roadmap.md) |  |
 | D-28 | Quan hệ với fraud-detection | Accepted | v0.3 (13.1–13.7) | [scope.md](../scope.md) |  |
 | D-29 | Repo | Accepted | v0.3 (13.1–13.7) | Tại file này |  |
-| D-30 | Trạng thái đầu kỳ | Accepted | v0.4-draft (13.10) | [opening_balance.md](../simulator/opening_balance.md) |  |
+| D-30 | Trạng thái đầu kỳ | Accepted | v0.4-draft (13.10) | [opening_balance.md](../simulator/opening_balance.md) | Bổ sung 13/12/2026 (Bình quyết): TK 5010, 4590 đầu kỳ = 0 |
 | D-31 | Mô hình giao dịch | Accepted | v0.4-draft (13.10) | [transaction_lifecycle.md](../domain/transaction_lifecycle.md), [data_ownership.md](../data/data_ownership.md) | Phần trạng thái **superseded** bởi D-44; thêm quy tắc request tại quầy (13.15) |
 | D-32 | Đối soát | Accepted | v0.4-draft (13.10) | [reconciliation_spec.md](../domain/reconciliation_spec.md) | Manifest theo D-48; sửa câu hỏi REQ-01 (13.15) |
 | D-33 | Mô hình thời gian | Accepted | v0.4-draft (13.10) | [eod_processing.md](../domain/eod_processing.md) | Thêm ngoại lệ D-45(a) (13.15) |

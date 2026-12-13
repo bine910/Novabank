@@ -40,10 +40,10 @@ Danh mục sự kiện gốc: [business_events.md](business_events.md). Cột "�
 
 | Event | Tên | Nợ | Có | Số tiền | Điều kiện / ghi chú |
 |---|---|---|---|---|---|
-| EV00 | Khởi tạo trạng thái đầu kỳ (30/11/2025) | TODO | TODO | TODO | Theo snapshot; cân đối tài sản, nợ, vốn và P&L lũy kế 01–11/2025 (D-30, D-42) |
+| EV00 | Khởi tạo trạng thái đầu kỳ (30/11/2025) | 1010 (từng chi nhánh), 1110, 1900, 8010 (lũy kế) | 4210 (từng khách), 4220 (từng sổ TD), 4910, 6010, 6910, 7110, 7120 (lũy kế) | Theo snapshot | **Bình làm, đã review 13/12/2026.** Mỗi tài khoản ghi ở cột tăng của loại tài khoản. 1900 = phần chênh để tổng Nợ = tổng Có, chỉ dùng lúc khởi tạo (D-30, D-43). 5010 và 4590 đầu kỳ = 0 ([opening_balance.md](../simulator/opening_balance.md)). P&L lũy kế 01–11/2025 theo D-42 |
 | EV01 | Tạo khách hàng, KYC | N/A | N/A | N/A | Không phát sinh hạch toán |
 | EV02 | Mở tài khoản CASA | N/A | N/A | N/A | Không phát sinh hạch toán |
-| EV03 | Nạp tiền mặt tại quầy | TODO | TODO | TODO | Tài khoản hợp lệ |
+| EV03 | Nạp tiền mặt tại quầy | 1010 (chi nhánh nhận tiền) | 4210 (KH nạp) | A | **Bình làm, đã review 13/12/2026.** Tài khoản hợp lệ |
 | EV04 | Rút tiền mặt tại quầy | TODO | TODO | TODO | Đủ số dư (BR-01) và đủ tiền mặt quỹ chi nhánh (D-43); xem Q-ACC-02 |
 | EV05 | Chuyển khoản nội bộ | 4210 (KH A) | 4210 (KH B) | A | **Đã xác nhận** (proposal mục 2.5, 6.3) |
 | EV06 | Chuyển đi liên ngân hàng (có phí nếu tại quầy) | TODO | TODO | TODO | Phí tại quầy theo product_rules; phân biệt posting và settlement (D-44) |
